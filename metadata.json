@@ -1,0 +1,6 @@
+{
+  "name": "聖誕餅乾工坊 Christmas Cookie Studio",
+  "description": "溫暖手繪繪本風 3D 聖誕餅乾烘焙互動工坊：自由選擇薑餅人、聖誕樹與聖誕星星造型，並體驗即時烤箱烘烤上色與清脆出爐音效。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
